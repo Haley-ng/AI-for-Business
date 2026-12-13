@@ -1,0 +1,8 @@
+# Local data and spreadsheet files: do not commit or push these datasets.
+*.csv
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+# Generated feature data and cached embeddings.
+/features/
