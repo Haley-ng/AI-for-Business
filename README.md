@@ -17,6 +17,28 @@ Run the current workflow in this order, executing each notebook from top to bott
 3. [`phase3_modelling.ipynb`](./phase3_modelling.ipynb) — compares a critic-score baseline, random forests, and a neural network; evaluates the selected model; and includes business-value, calibration, feature-importance/SHAP, counterfactual, and topic analyses.
 The numbered notebooks (`1_cleaning_merging_EDA.ipynb`, `2_feature_engineering.ipynb`, and `3_modelling.ipynb`) are an earlier workflow version. The `phase1`–`phase3` notebooks above are the current project path.
 
+## Contributions and section ownership
+
+The notebooks only record an explicit owner for phase 3 sections 5 and 6. Other entries are marked **To confirm** rather than inferred from commit history.
+
+| Notebook / section | Work | Contributor |
+|---|---|---|
+| Phase 1, sections 0–7 | Data cleaning, merging, target construction, split, EDA, and exports | Huyen, Fred |
+| Phase 2, sections 0–8 | Feature engineering, review embeddings, and feature exports | Huyen |
+| Phase 3, sections 0–2 | Setup, shared helpers, data loading, and evaluation rules | Danil |
+| Phase 3, section 3 | Critic-score baseline (SQ1) | Danil |
+| Phase 3, section 4 | Random-forest comparison (SQ2) | Fred |
+| Phase 3, section 5 | Neural network (SQ2) | Viktor Shaurek |
+| Phase 3, section 6 | Held-out test evaluation (SQ2) | Viktor Shaurek |
+| Phase 3, section 7 | Model selection and SQ1/SQ2 conclusions | To confirm |
+| Phase 3, section 8 | Business value (SQ5) | To confirm |
+| Phase 3, section 9 | Save the winning model and input translator | To confirm |
+| Phase 3, section 10 | Honesty checks | To confirm |
+| Phase 3, section 11 | Feature and review-theme explanations (SHAP, SQ3) | Huyen, Fred |
+| Phase 3, section 12 | Counterfactuals (SQ4) | To confirm |
+| Phase 3, section 13 | Conclusions and recommendations | To confirm |
+| Phase 3, section 14 | BERTopic review-theme bonus | To confirm |
+
 ## Data
 
 Phase 1 expects these source workbooks in the repository root:
